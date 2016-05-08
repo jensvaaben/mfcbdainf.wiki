@@ -1,4 +1,4 @@
 Welcome to the mfcbdainf wiki!
 
 
-![mfcbdainf main view](images/main.png)
+![mfcbdainf main view](wiki/images/main.png)
